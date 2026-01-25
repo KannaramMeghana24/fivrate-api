@@ -1,5 +1,5 @@
 const ALLOWED_ORIGINS = new Set([
-  "https://fivrate-frontend.pages.dev",
+  "https://fivrate-frontend-ctg.pages.dev/",
   "http://localhost:3000",
   "http://localhost:8000",
 ]);
